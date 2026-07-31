@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Layout</title>
+  </head>
+  <style>
+    body {
+      background-color: greenyellow;
+      padding: 10px;
+      width: 100vw;
+      height: 100vh;
+    }
+    body > *:not(.content-container),.section-container >*,aside {
+      padding: 10px;
+      border: 2px solid black;
+      border-radius: 5px;
+    }
+    body > * {
+        margin-bottom:10px;
+        font-size: 20px;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    header {
+      background-color: blueviolet;
+      color:#fff;
+    }
+    section {
+        color:#fff;
+      background-color: chocolate;
+    }
+    nav {
+      background-color: blue;
+      color: #fff;
+    }
+    article {
+      background-color: blanchedalmond;
+    }
+    aside {
+      background-color: palevioletred;
+      width: 40%;
+      color:#fff;
+    }
+    footer {
+      background-color: aqua;
+    }
+    header,
+    nav,
+    footer {
+      height: calc(10% - 10px);
+    }
+   
+    .content-container{
+        display: flex;
+        width:100%;
+        height:70%;
+        gap:10px;
+    }
+    .section-container{
+        width: 60%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        gap:10px;
+       
+    }
+    .section-container > *{
+        height: 50%;
+    }
+  </style>
+  <body>
+    <header class="bg-grey">HEADER</header>
+    <nav>NAV</nav>
+    <div class="content-container">
+      <div class="section-container">
+        <marquee>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos dignissimos aperiam dolor sit excepturi sequi vitae est, sapiente soluta? Architecto laboriosam veritatis explicabo quibusdam id ipsa sint aliquam earum voluptates.</marquee>
+        <section>SECTION</section>
+        <article>ARTICLE</article>
+      </div>
+      <aside>ASIDE</aside>
+    </div>
+
+    <footer>FOOTER</footer>
+  </body>
+</html>
